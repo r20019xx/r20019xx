@@ -1,30 +1,31 @@
-# James / r20019xx
+# hey, I'm James (Foxie).
 
-```text
-$ whoami
-  Backend engineer · Taiwan
-  Master's degree in Computer Science · Virginia Tech
+Backend engineer. Building services in Go and tinkering with personal infrastructure.
 
-$ interests
-  Distributed systems / personal infrastructure / automation
-  Cars / motorcycles / rhythm games
+```yaml
+primary: Go
+also_using: [Java, Python]
+interests: [distributed systems, automation, developer tools]
+offline: [cars, motorcycles, rhythm games]
+education: Computer Science, Virginia Tech (Master's)
 ```
 
-### Toolbox
-
-`Java` · `Go` · `Python` · `C/C++` · `Spring Boot` · `Gin` · `Flask`
-
-`SQL` · `Redis` · `Kafka` · `Docker` · `Cloudflare Workers`
-
-### GitHub telemetry
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=r20019xx&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=r20019xx&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Top languages" />
+<p>
+  <img src="https://skillicons.dev/icons?i=go,java,py,cpp,redis,mysql,kafka,docker,cloudflare" alt="Go, Java, Python, C++, Redis, MySQL, Kafka, Docker, Cloudflare" />
 </p>
 
-### Off the clock
+### ~/lab
 
-Building personal tools, exploring agent-assisted workflows, and occasionally spending too much time thinking about cars.
+Personal experiments in web services, cloud infrastructure and agent-assisted workflows. I like building tools that make everyday life a little easier.
 
-<sub>Contact: <a href="mailto:james84663226@gmail.com">email</a> · <a href="https://r20019xx.github.io/">portfolio</a></sub>
+### ~/activity
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=r20019xx&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub activity stats" />
+</p>
+
+<p>
+  <samp><a href="https://r20019xx.github.io/">portfolio</a> · <a href="mailto:james84663226@gmail.com">email</a></samp>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=r20019xx&amp;label=visits&amp;color=64748b&amp;style=flat-square" alt="Profile view counter" />
+</p>
